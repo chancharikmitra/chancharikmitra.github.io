@@ -5,7 +5,7 @@
 const authorInfo = {
     "Chancharik Mitra": { 
         url: "https://chancharikmitra.github.io/",
-        affiliation: "CMU"
+        affiliation: "MIT"
     },
     "Deva Ramanan": { 
         url: "https://www.cs.cmu.edu/~deva/",
@@ -164,6 +164,14 @@ const authorInfo = {
         affiliation: "UIUC"
     },
    
+    "Gedas Bertasius": {
+        url: "https://www.gedasbertasius.com/",
+        affiliation: "UNC Chapel Hill"
+    },
+    "Graham Neubig": {
+        url: "https://www.phontron.com/",
+        affiliation: "CMU"
+    },
     // Add more authors as needed...
 };
 
@@ -172,6 +180,14 @@ const authorInfo = {
 // Most recent first
 // ============================================
 const newsItems = [
+    {
+        date: "Aug 2026",
+        content: "🎓 Started my <strong>Ph.D. at MIT EECS</strong>, advised by <a href=\"https://pliang279.github.io/\">Paul Pu Liang</a> and <a href=\"https://web.mit.edu/torralba/www/\">Antonio Torralba</a>!"
+    },
+    {
+        date: "2026",
+        content: "🎉 Papers accepted at <strong>ECCV 2026</strong> (<strong>Spotlight Oral</strong>), <strong>CVPR 2026</strong> (<strong>Highlight</strong>), <strong>ACL 2026</strong>, and <strong>EMNLP 2026</strong>!"
+    },
     {
         date: "Dec 2025",
         content: "🎉 <em>CameraBench</em> received a <strong>Spotlight</strong> at <strong>NeurIPS 2025</strong> Datasets & Benchmarks track!",
@@ -192,9 +208,54 @@ const newsItems = [
 // ============================================
 const publications = [
     {
+        title: "Targeted Adaptation of World-Action Models via Interaction and Motion Heads",
+        authors: ["Yuze Zhu", "Jacky Li", "Yusen Luo", "Ken Jiankun Zheng", "Chancharik Mitra", "Trevor Darrell", "Roei Herzig"],
+        venue: "Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027",
+        year: 2027,
+        tags: ["few-shot", "mech-interp", "robotics"],
+        image: null,
+        links: { paper: "https://arxiv.org/abs/2611.33963" },
+        bibtex: `@article{zhu2027headlight,
+  title={Targeted Adaptation of World-Action Models via Interaction and Motion Heads},
+  author={Zhu, Yuze and Li, Jacky and Luo, Yusen and Zheng, Ken Jiankun and Mitra, Chancharik and Darrell, Trevor and Herzig, Roei},
+  journal={arXiv preprint arXiv:2611.33963},
+  year={2027}
+}`
+    },
+    {
+        title: "Moodio: A Professional Video Studio for Anyone",
+        authors: ["Ryan Rao", "George Liu", "Ruihuang Yang", "Chancharik Mitra", "Siyuan Cen", "Yuhan Huang", "Shihang Zhu", "Jiaxi Li", "Ruojin Li", "Hewei Wang", "Yu Tong Tiffany Ling", "Yili Han", "Yilun Du", "Graham Neubig", "Deva Ramanan", "Zhiqiu Lin"],
+        venue: "Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027",
+        year: 2027,
+        tags: ["vision-language"],
+        image: null,
+        links: {  },
+        bibtex: `@article{rao2027moodio,
+  title={Moodio: A Professional Video Studio for Anyone},
+  author={Rao, Ryan and Liu, George and Yang, Ruihuang and Mitra, Chancharik and Cen, Siyuan and Huang, Yuhan and Zhu, Shihang and Li, Jiaxi and Li, Ruojin and Wang, Hewei and Ling, Yu Tong Tiffany and Han, Yili and Du, Yilun and Neubig, Graham and Ramanan, Deva and Lin, Zhiqiu},
+  journal={Under review},
+  year={2027}
+}`
+    },
+    {
+        title: "Auditing VideoQA Benchmarks",
+        authors: ["Hao-Tang Tsui", "Zhiqiu Lin", "Isaac Li", "Jean de Dieu Nyandwi", "Siyuan Cen", "Abrar Anwar", "Rodolfo Corona", "Kewen Wu", "Chancharik Mitra", "Deva Ramanan"],
+        venue: "Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027",
+        year: 2027,
+        tags: ["vision-language"],
+        image: null,
+        links: {  },
+        bibtex: `@article{tsui2027auditing,
+  title={Auditing VideoQA Benchmarks},
+  author={Tsui, Hao-Tang and Lin, Zhiqiu and Li, Isaac and Nyandwi, Jean de Dieu and Cen, Siyuan and Anwar, Abrar and Corona, Rodolfo and Wu, Kewen and Mitra, Chancharik and Ramanan, Deva},
+  journal={Under review},
+  year={2027}
+}`
+    },
+    {
         title: "Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations",
         authors: ["Chancharik Mitra*", "Yusen Luo*", "Raj Saravanan*", "Dantong Niu", "Anirudh Pai", "Jesse Thomason", "Trevor Darrell", "Abrar Anwar", "Deva Ramanan", "Roei Herzig"],
-        venue: "Submitted 2026",
+        venue: "European Conference on Computer Vision (ECCV), 2026 (Spotlight Oral)",
         year: 2026,
         tags: ["few-shot", "mech-interp", "robotics", "vision-language"],
         image: null,
@@ -202,38 +263,85 @@ const publications = [
         bibtex: `@article{mitra2026robotic,
   title={Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations},
   author={Mitra, Chancharik and Luo, Yusen and Saravanan, Raj and Niu, Dantong and Pai, Anirudh and Thomason, Jesse and Darrell, Trevor and Anwar, Abrar and Ramanan, Deva and Herzig, Roei},
-  journal={arXiv preprint},
+  booktitle={European Conference on Computer Vision (ECCV)},
   year={2026}
 }`
     },
     {
         title: "Building a Precise Video Language with Human-AI Oversight",
         authors: ["Chancharik Mitra*", "Siyuan Cen*", "Zhiqiu Lin*", "Isaac Li", "Yuhan Huang", "Yu Tong Tiffany Ling", "Hewei Wang", "Irene Pi", "Shihang Zhu", "Yili Han", "Yilun Du", "Deva Ramanan"],
-        venue: "Submitted 2026",
+        venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026 (Highlight)",
         year: 2026,
         tags: ["compositionality", "vision-language"],
         image: null,
-        links: { paper: "https://drive.google.com/file/d/1iwHsYMTDz23Kk7gCC4Dxyt9gsJ0h-vUV/view?usp=sharing"},
+        links: { paper: "https://drive.google.com/file/d/1iwHsYMTDz23Kk7gCC4Dxyt9gsJ0h-vUV/view?usp=sharing", project: "https://linzhiqiu.github.io/papers/chai/"},
         bibtex: `@article{mitra2026building,
   title={Building a Precise Video Language with Human-AI Oversight},
   author={Mitra, Chancharik and Cen, Siyuan and Lin, Zhiqiu and Li, Isaac and Huang, Yuhan and Ling, Yu Tong Tiffany and Wang, Hewei and Pi, Irene and Zhu, Shihang and Han, Yili and Du, Yilun and Ramanan, Deva},
-  journal={arXiv preprint},
+  booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
   year={2026}
 }`
     },
     {
         title: "Activation Reward Models for Few-Shot Model Alignment",
         authors: ["Tianning Chai*", "Chancharik Mitra*", "Brandon Huang", "Gautam Rajendrakumar Gare", "Zhiqiu Lin", "Assaf Arbelle", "Leonid Karlinsky", "Rogerio Feris", "Trevor Darrell", "Deva Ramanan", "Roei Herzig"],
-        venue: "Submission to Annual Meeting of the Association for Computational Linguistics (ACL), 2026",
+        venue: "Annual Meeting of the Association for Computational Linguistics (ACL), 2026",
         year: 2026,
         tags: ["few-shot", "mech-interp", "vision-language"],
         image: null,
         links: { paper: "https://arxiv.org/abs/2507.01368" },
-        bibtex: `@article{chai2025activation,
+        bibtex: `@inproceedings{chai2026activation,
   title={Activation Reward Models for Few-Shot Model Alignment},
-  author={Chai, Tianning and Mitra, Chancharik and Huang, Brandon and Gare, Gautam Rajendrakumar and Lin, Zhiqiu and Arbelle, Assaf and Karlinsky, Leonid and Feris, Rogerio and Darrell, Trevor and Ramanan, Deva and others},
-  journal={arXiv preprint arXiv:2507.01368},
-  year={2025}
+  author={Chai, Tianning and Mitra, Chancharik and Huang, Brandon and Gare, Gautam Rajendrakumar and Lin, Zhiqiu and Arbelle, Assaf and Karlinsky, Leonid and Feris, Rogerio and Darrell, Trevor and Ramanan, Deva and Herzig, Roei},
+  booktitle={Annual Meeting of the Association for Computational Linguistics (ACL)},
+  year={2026}
+}`
+    },
+    {
+        title: "TimeBlind: A Spatio-Temporal Compositionality Benchmark for Video LLMs",
+        authors: ["Baiqi Li", "Kangyi Zhao", "Ce Zhang", "Chancharik Mitra", "Jean de Dieu Nyandwi", "Gedas Bertasius"],
+        venue: "Empirical Methods in Natural Language Processing (EMNLP), 2026",
+        year: 2026,
+        tags: ["compositionality", "vision-language"],
+        image: null,
+        links: { paper: "https://arxiv.org/pdf/2602.00288" },
+        bibtex: `@inproceedings{li2026timeblind,
+  title={TimeBlind: A Spatio-Temporal Compositionality Benchmark for Video LLMs},
+  author={Li, Baiqi and Zhao, Kangyi and Zhang, Ce and Mitra, Chancharik and Nyandwi, Jean de Dieu and Bertasius, Gedas},
+  booktitle={Empirical Methods in Natural Language Processing (EMNLP)},
+  year={2026}
+}`
+    },
+    {
+        title: "Edison 3.0: A Multimodal RAG System for Large-Scale Educational Q&A with Human-in-the-Loop Oversight",
+        authors: ["Meenakshi Mittal", "Rishi Khare", "Mihran Miroyan", "Chancharik Mitra", "Narges Norouzi"],
+        venue: "ACM Technical Symposium on Computer Science Education (SIGCSE), 2026",
+        year: 2026,
+        tags: ["edai"],
+        image: null,
+        links: {  },
+        bibtex: `@inproceedings{mittal2026edison,
+  title={Edison 3.0: A Multimodal RAG System for Large-Scale Educational Q&A with Human-in-the-Loop Oversight},
+  author={Mittal, Meenakshi and Khare, Rishi and Miroyan, Mihran and Mitra, Chancharik and Norouzi, Narges},
+  booktitle={ACM Technical Symposium on Computer Science Education (SIGCSE)},
+  pages={1712--1712},
+  year={2026}
+}`
+    },
+    {
+        title: "Improving Online Learning: Using Utterance Distribution to Improve Student-Facing Assistants in Discussion Forums",
+        authors: ["Wolfgang Edholm", "Justin Park", "Mihran Miroyan", "Chancharik Mitra", "Narges Norouzi"],
+        venue: "ACM Technical Symposium on Computer Science Education (SIGCSE), 2026",
+        year: 2026,
+        tags: ["edai"],
+        image: null,
+        links: {  },
+        bibtex: `@inproceedings{edholm2026improving,
+  title={Improving Online Learning: Using Utterance Distribution to Improve Student-Facing Assistants in Discussion Forums},
+  author={Edholm, Wolfgang and Park, Justin and Miroyan, Mihran and Mitra, Chancharik and Norouzi, Narges},
+  booktitle={ACM Technical Symposium on Computer Science Education (SIGCSE)},
+  pages={1313--1314},
+  year={2026}
 }`
     },
     {
