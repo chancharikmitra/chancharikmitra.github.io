@@ -186,7 +186,7 @@ const newsItems = [
     },
     {
         date: "2026",
-        content: "🎉 Papers accepted at <strong>ECCV 2026</strong> (<strong>Spotlight Oral</strong>), <strong>CVPR 2026</strong> (<strong>Highlight</strong>), <strong>ACL 2026</strong>, and <strong>EMNLP 2026</strong>!"
+        content: "📅 <strong>2026 Yearly Roundup:</strong> Papers accepted at <strong>ECCV 2026</strong> (<strong>Spotlight Oral</strong>), <strong>CVPR 2026</strong> (<strong>Highlight</strong>), <strong>ACL 2026</strong>, and <strong>EMNLP 2026</strong>!"
     },
     {
         date: "Dec 2025",
@@ -227,7 +227,7 @@ const publications = [
         authors: ["Ryan Rao", "George Liu", "Ruihuang Yang", "Chancharik Mitra", "Siyuan Cen", "Yuhan Huang", "Shihang Zhu", "Jiaxi Li", "Ruojin Li", "Hewei Wang", "Yu Tong Tiffany Ling", "Yili Han", "Yilun Du", "Graham Neubig", "Deva Ramanan", "Zhiqiu Lin"],
         venue: "Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027",
         year: 2027,
-        tags: ["vision-language"],
+        tags: ["compositionality", "vision-language"],
         image: null,
         links: {  },
         bibtex: `@article{rao2027moodio,
@@ -242,7 +242,7 @@ const publications = [
         authors: ["Hao-Tang Tsui", "Zhiqiu Lin", "Isaac Li", "Jean de Dieu Nyandwi", "Siyuan Cen", "Abrar Anwar", "Rodolfo Corona", "Kewen Wu", "Chancharik Mitra", "Deva Ramanan"],
         venue: "Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027",
         year: 2027,
-        tags: ["vision-language"],
+        tags: ["pragmatics", "vision-language"],
         image: null,
         links: {  },
         bibtex: `@article{tsui2027auditing,
